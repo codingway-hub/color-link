@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>色彩连接</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>色彩连接</h1>
+            <div id="level-info">关卡: <span id="level">1</span></div>
+            <div id="moves-info">步数: <span id="moves">10</span></div>
+            <div id="blocks-info">消除: <span id="cleared">0</span>/<span id="total">36</span></div>
+        </header>
+        <div id="game-container">
+            <canvas id="game-canvas"></canvas>
+        </div>
+        <div id="buttons">
+            <button id="reset-btn">重置关卡</button>
+            <button id="menu-btn">主菜单</button>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
